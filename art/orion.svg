@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+<defs><filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<path fill="#e68870" d="M0 0h960v600H0z"/>
+<circle fill="#ffdc96" cx="735" cy="157" r="95"/><circle fill="#e68870" cx="768" cy="122" r="85"/><path fill="#303b63" d="M0 414Q236 291 561 388Q824 419 960 370V600H0Z"/><path fill="none" stroke="#f9ca7c" stroke-width="3" stroke-linecap="round" d="M390 217L674 141M387 224L594 214"/><path fill="none" stroke="#181f3b" stroke-width="19" stroke-linecap="round" d="M217 546L347 336L438 564M328 338L351 132"/><path fill="#ffdfac" d="M131 149Q173 483 541 402Z"/><path fill="#a75051" d="M132 150L367 257L541 402Z"/><path fill="none" stroke="#ffe1b8" stroke-width="7" stroke-linecap="round" d="M134 151L352 134L540 402"/><circle fill="#1f2841" cx="353" cy="135" r="18"/><path fill="#152b39" d="M0 460Q505 546 960 451V600H0Z"/>
+<rect width="960" height="600" filter="url(#paper)" opacity=".24" style="mix-blend-mode:multiply"/></svg>
