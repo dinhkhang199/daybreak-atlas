@@ -4,6 +4,8 @@
 
 Six illustrated stories trace an outcome back to its source. See what happened on Sado Island, how Bhutan earned malaria-free certification, or how a kindergarten water study came full circle. Each page has its own share URL, source date, limits on what can be concluded and a 1200 × 630 social card.
 
+[Desktop screenshot](proof.png) · [Mobile screenshot](phone.png)
+
 ## What changes on your next visit
 
 The illustrated feature rotates daily in local time. The six reports and their sources are in [stories.js](stories.js). They remain available if publisher APIs are down.
